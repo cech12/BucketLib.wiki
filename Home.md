@@ -15,5 +15,4 @@ BucketLib is a **Minecraft Forge** library mod for developers. The purpose is to
 
 ## Links
 
-* Guide to add this library mod to your project
-* Configuration
+* [Developer Guide](Developer-Guide)
