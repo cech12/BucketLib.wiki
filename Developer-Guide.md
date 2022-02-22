@@ -1,5 +1,6 @@
 # Add a Bucket
 
+
 ## Adding BucketLib to your project:
 
 [![](https://jitpack.io/v/cech12/bucketlib.svg)](https://jitpack.io/#cech12/bucketlib)
@@ -82,6 +83,35 @@ The property `dyeable` contains a hard coded color and enables the possibility t
 
 A list of all properties can be found in the class [`UniversalBucketItem.Properties`](https://github.com/cech12/BucketLib/blob/1.18/src/main/java/cech12/bucketlib/api/item/UniversalBucketItem.java).
 
+## Example Mods
+* [Ceramic Bucket](https://github.com/cech12/CeramicBucket)
+
 # Make your mod compatible
 
-TODO
+## Classes & interfaces
+
+### Fluids
+
+Every **registered** fluid that returns through its `getBucket()` method a bucket item which extends the `BucketItem` class is compatible with this library mod.
+
+### Blocks
+
+Your mod adds bucket items which contain blocks (like powder snow)?
+To be compatible with this library mod, these bucket items need to extend the vanilla `SolidBucketItem` class.
+
+### Entities
+
+When your mod adds entities that can be picked up with a bucket, some things must be followed to be compatible with this library mod.
+
+The bucket items must extend the vanilla class `MobBucketItem` and the corresponding entities must implement the vanilla interface `Bucketable`.
+
+### Textures
+
+The textures of your bucket contents must be placed in the following directory:
+
+`assets/YOURMOD/textures/item/bucket_content/ID_OF_CONTENT.png`
+
+**Example:** Your mod with the mod id `epicmod` adds a new block with the id `epicmod:quicksand`. Your texture should be placed here: ``assets/epicmod/textures/item/bucket_content/quicksand.png``
+
+## Example Mods
+* [Unusual Fish (PR is opened)](https://github.com/Peeko32213/UnusualFish/pull/13)
