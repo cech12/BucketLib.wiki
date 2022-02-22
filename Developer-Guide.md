@@ -1,3 +1,5 @@
+# Add Bucket
+
 ## Adding BucketLib to your project:
 
 [![](https://jitpack.io/v/cech12/bucketlib.svg)](https://jitpack.io/#cech12/bucketlib)
@@ -79,3 +81,7 @@ The property `crackingFluids` can be set via a list of fluids or (in this case) 
 The property `dyeable` contains a hard coded color and enables the possibility to dye the bucket.
 
 A list of all properties can be found in the class [`UniversalBucketItem.Properties`](https://github.com/cech12/BucketLib/blob/1.18/src/main/java/cech12/bucketlib/api/item/UniversalBucketItem.java).
+
+# Make your mod compatible
+
+TODO
