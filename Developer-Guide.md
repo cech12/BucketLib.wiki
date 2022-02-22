@@ -1,4 +1,4 @@
-# Add Bucket
+# Add a Bucket
 
 ## Adding BucketLib to your project:
 
