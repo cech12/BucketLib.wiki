@@ -59,30 +59,6 @@ public class YourMod {
 }
 ```
 
-To have a dynamic item model for your new bucket, you should use the given parent model [`bucketlib:item/universal_bucket`](https://github.com/cech12/BucketLib/blob/1.18/src/main/resources/assets/bucketlib/models/item/universal_bucket.json). It automatically adds the content textures (fluids, blocks, entities) and provides standard textures for the `base`, `lowerBase`, `fluidMask`, `crackedBase`, `crackedLowerBase`, `crackedFluidMask`.
-
-You can overwrite the standard textures to add your own design to your bucket.
-
-The `lower` textures are needed for entity buckets, because the textures of them are placed lower than for fluid or block buckets. Example textures can be found [here](https://github.com/cech12/BucketLib/tree/1.18/src/main/resources/assets/bucketlib/textures/item) and in the [Ceramic Bucket mod](https://github.com/cech12/CeramicBucket/tree/1.18/src/main/resources/assets/ceramicbucket/textures/item).
-
-The cracked textures only need to be overridden if your bucket uses cracking properties like `upperCrackingTemperature ` or `lowerCrackingTemperature`.
-
-It is recommended to not overwrite the fluid masks and to have a similar position for the bucket contents to support the textures of other mods entities & blocks, that can be picked up by a bucket.
-
-Here is an example of the [Ceramic Bucket](https://github.com/cech12/CeramicBucket) mod:
-
-```json
-{
-  "parent": "bucketlib:item/universal_bucket",
-  "textures": {
-    "base": "ceramicbucket:item/ceramic_bucket",
-    "lowerBase": "ceramicbucket:item/ceramic_bucket_lower",
-    "crackedBase": "ceramicbucket:item/ceramic_bucket_cracked",
-    "crackedLowerBase": "ceramicbucket:item/ceramic_bucket_cracked_lower"
-  }
-}
-```
-
 ## Configure your bucket
 
 Your bucket can be configured by changing the passed `UniversalBucketItem.Properties` object.
@@ -106,6 +82,32 @@ The property `crackingFluids` can be set via a list of fluids or (in this case) 
 The property `dyeable` contains a hard coded color and enables the possibility to dye the bucket.
 
 A list of all properties can be found in the class [`UniversalBucketItem.Properties`](https://github.com/cech12/BucketLib/blob/1.18/src/main/java/cech12/bucketlib/api/item/UniversalBucketItem.java).
+
+## Models & Textures
+
+To have a dynamic item model for your new bucket, you should use the given parent model [`bucketlib:item/universal_bucket`](https://github.com/cech12/BucketLib/blob/1.18/src/main/resources/assets/bucketlib/models/item/universal_bucket.json). It automatically adds the content textures (fluids, blocks, entities) and provides standard textures for the `base`, `lowerBase`, `fluidMask`, `crackedBase`, `crackedLowerBase`, `crackedFluidMask`.
+
+You can overwrite the standard textures to add your own design to your bucket.
+
+The `lower` textures are needed for entity buckets, because the textures of them are placed lower than for fluid or block buckets. Example textures can be found [here](https://github.com/cech12/BucketLib/tree/1.18/src/main/resources/assets/bucketlib/textures/item) and in the [Ceramic Bucket mod](https://github.com/cech12/CeramicBucket/tree/1.18/src/main/resources/assets/ceramicbucket/textures/item).
+
+The cracked textures only need to be overridden if your bucket uses cracking properties like `upperCrackingTemperature ` or `lowerCrackingTemperature`.
+
+It is recommended to not overwrite the fluid masks and to have a similar position for the bucket contents to support the textures of other mods entities & blocks, that can be picked up by a bucket.
+
+Here is an example of the [Ceramic Bucket](https://github.com/cech12/CeramicBucket) mod:
+
+```json
+{
+  "parent": "bucketlib:item/universal_bucket",
+  "textures": {
+    "base": "ceramicbucket:item/ceramic_bucket",
+    "lowerBase": "ceramicbucket:item/ceramic_bucket_lower",
+    "crackedBase": "ceramicbucket:item/ceramic_bucket_cracked",
+    "crackedLowerBase": "ceramicbucket:item/ceramic_bucket_cracked_lower"
+  }
+}
+```
 
 ## Example Mods
 * [Ceramic Bucket](https://github.com/cech12/CeramicBucket)
