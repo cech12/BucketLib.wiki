@@ -131,7 +131,7 @@ When your mod adds entities that can be picked up with a bucket, some things mus
 
 The bucket items must extend the vanilla class `MobBucketItem` and the corresponding entities must implement the vanilla interface `Bucketable`.
 
-### Textures
+## Textures
 
 The textures of your bucket contents (blocks & entities) must be placed in the following directory:
 
