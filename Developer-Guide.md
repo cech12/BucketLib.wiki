@@ -140,4 +140,5 @@ The textures of your bucket contents (blocks & entities) must be placed in the f
 **Example:** Your mod with the mod id `epicmod` adds a new block with the id `epicmod:quicksand`. Your texture should be placed here: ``assets/epicmod/textures/item/bucket_content/quicksand.png``
 
 ## Example Mods
+* [Quicksand](https://github.com/Moodsss/Quicksand)
 * [Unusual Fish (PR is opened)](https://github.com/Peeko32213/UnusualFish/pull/13)
