@@ -143,4 +143,5 @@ The textures of your bucket contents (blocks & entities) must be placed in the f
 ## Example Mods
 * [Alex's Mobs](https://github.com/Alex-the-666/AlexsMobs) ([PR](https://github.com/Alex-the-666/AlexsMobs/pull/955)) supported since alexsmobs-1.18.1
 * [Quicksand](https://github.com/Moodsss/Quicksand)
+* [The Undergarden](https://github.com/quek04/The-Undergarden) ([PR](https://github.com/quek04/The-Undergarden/pull/142) opened)
 * [Unusual Fish](https://github.com/Peeko32213/UnusualFish ) ([PR](https://github.com/Peeko32213/UnusualFish/pull/15) was merged) 
