@@ -146,4 +146,4 @@ The textures of your bucket contents (blocks & entities) must be placed in the f
 * [Naturalist](https://github.com/starfish-studios/Naturalist) ([PR](https://github.com/starfish-studios/Naturalist/pull/9) opened)
 * [Quicksand](https://github.com/Moodsss/Quicksand)
 * [The Undergarden](https://github.com/quek04/The-Undergarden) ([PR](https://github.com/quek04/The-Undergarden/pull/142) opened)
-* [Unusual Fish](https://github.com/Peeko32213/UnusualFish ) ([PR](https://github.com/Peeko32213/UnusualFish/pull/15)) partially supported since Unusual Fish 1.0.0 ()
+* [Unusual Fish](https://github.com/Peeko32213/UnusualFish ) ([PR](https://github.com/Peeko32213/UnusualFish/pull/15)) partially supported since Unusual Fish 1.0.0
