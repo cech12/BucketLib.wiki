@@ -142,6 +142,7 @@ The textures of your bucket contents (blocks & entities) must be placed in the f
 
 ## Example Mods
 * [Alex's Mobs](https://github.com/Alex-the-666/AlexsMobs) ([PR](https://github.com/Alex-the-666/AlexsMobs/pull/955)) supported since alexsmobs-1.18.1
+* [Aquaculture 2](https://github.com/TeamMetallurgy/Aquaculture) ([PR](https://github.com/TeamMetallurgy/Aquaculture/pull/336)) supported since [Aquaculture-1.18.2-2.3.7](https://www.curseforge.com/minecraft/mc-mods/aquaculture/files/3844973)
 * [Better Animals Plus](https://github.com/itsmeow/betteranimalsplus) ([PR](https://github.com/itsmeow/betteranimalsplus/pull/348) opened)
 * [Fins and Trails](https://github.com/teamdraco/finsandtails) ([PR](https://github.com/teamdraco/finsandtails/pull/15) opened)
 * [Naturalist](https://github.com/starfish-studios/Naturalist) ([PR](https://github.com/starfish-studios/Naturalist/pull/9) opened)
