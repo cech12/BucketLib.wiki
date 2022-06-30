@@ -141,11 +141,11 @@ The textures of your bucket contents (blocks & entities) must be placed in the f
 **Example:** Your mod with the mod id `epicmod` adds a new block with the id `epicmod:quicksand`. Your texture should be placed here: ``assets/epicmod/textures/item/bucket_content/quicksand.png``
 
 ## Example Mods
-* [Alex's Mobs](https://github.com/Alex-the-666/AlexsMobs) ([PR](https://github.com/Alex-the-666/AlexsMobs/pull/955)) supported since alexsmobs-1.18.1
+* [Alex's Mobs](https://github.com/Alex-the-666/AlexsMobs) ([PR](https://github.com/Alex-the-666/AlexsMobs/pull/955)) supported since [alexsmobs-1.18.1](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs/files/3782294)
 * [Aquaculture 2](https://github.com/TeamMetallurgy/Aquaculture) ([PR](https://github.com/TeamMetallurgy/Aquaculture/pull/336)) supported since [Aquaculture-1.18.2-2.3.7](https://www.curseforge.com/minecraft/mc-mods/aquaculture/files/3844973)
 * [Better Animals Plus](https://github.com/itsmeow/betteranimalsplus) ([PR](https://github.com/itsmeow/betteranimalsplus/pull/348) opened)
 * [Fins and Trails](https://github.com/teamdraco/finsandtails) ([PR](https://github.com/teamdraco/finsandtails/pull/15) opened)
 * [Naturalist](https://github.com/starfish-studios/Naturalist) ([PR](https://github.com/starfish-studios/Naturalist/pull/9) opened)
-* [Quicksand](https://github.com/Moodsss/Quicksand) ([PR](https://github.com/Moodsss/Quicksand/pull/3/files)) supported since quicksandPR-1.5-HF
+* [Quicksand](https://github.com/Moodsss/Quicksand) ([PR](https://github.com/Moodsss/Quicksand/pull/3/files)) supported since [quicksandPR-1.5-HF](https://www.curseforge.com/minecraft/mc-mods/quick_sand/files/3662055)
 * [The Undergarden](https://github.com/quek04/The-Undergarden) ([PR](https://github.com/quek04/The-Undergarden/pull/142) opened)
-* [Unusual Fish](https://github.com/Peeko32213/UnusualFish ) ([PR](https://github.com/Peeko32213/UnusualFish/pull/15)) partially supported since Unusual Fish 1.0.0
+* [Unusual Fish](https://github.com/Peeko32213/UnusualFish ) ([PR](https://github.com/Peeko32213/UnusualFish/pull/15)) partially supported since [Unusual Fish 1.0.0](https://www.curseforge.com/minecraft/mc-mods/unusual-fish/files/3823222)
