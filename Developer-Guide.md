@@ -147,5 +147,5 @@ The textures of your bucket contents (blocks & entities) must be placed in the f
 * [Fins and Trails](https://github.com/teamdraco/finsandtails) ([PR](https://github.com/teamdraco/finsandtails/pull/15) opened)
 * [Naturalist](https://github.com/starfish-studios/Naturalist) ([PR](https://github.com/starfish-studios/Naturalist/pull/9) opened)
 * [Quicksand](https://github.com/Moodsss/Quicksand) ([PR](https://github.com/Moodsss/Quicksand/pull/3/files)) supported since [quicksandPR-1.5-HF](https://www.curseforge.com/minecraft/mc-mods/quick_sand/files/3662055)
-* [The Undergarden](https://github.com/quek04/The-Undergarden) ([PR](https://github.com/quek04/The-Undergarden/pull/142) opened)
+* [The Undergarden](https://github.com/quek04/The-Undergarden) ([1.18 PR](https://github.com/quek04/The-Undergarden/pull/142) opened) ([1.19 PR](https://github.com/quek04/The-Undergarden/pull/155) opened)
 * [Unusual Fish](https://github.com/Peeko32213/UnusualFish ) ([PR](https://github.com/Peeko32213/UnusualFish/pull/15)) partially supported since [Unusual Fish 1.0.0](https://www.curseforge.com/minecraft/mc-mods/unusual-fish/files/3823222)
