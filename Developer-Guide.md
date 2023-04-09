@@ -150,3 +150,4 @@ The textures of your bucket contents (blocks & entities) must be placed in the f
 * [The Undergarden](https://github.com/quek04/The-Undergarden) ([1.18 PR](https://github.com/quek04/The-Undergarden/pull/142) and [1.19 PR](https://github.com/quek04/The-Undergarden/pull/155) rejected by creator)
 * [Unusual Fish](https://github.com/Peeko32213/UnusualFish) ([PR](https://github.com/Peeko32213/UnusualFish/pull/15)) partially supported since [Unusual Fish 1.0.0](https://www.curseforge.com/minecraft/mc-mods/unusual-fish/files/3823222)
 * [Unusual Prehistory](https://github.com/Peeko32213/Unusual-Prehistory) ([PR](https://github.com/Peeko32213/Unusual-Prehistory/pull/3)) partially supported since [Unusual Prehistory 1.0.1](https://www.curseforge.com/minecraft/mc-mods/unusual-prehistory-forge/files/4075971)
+* [Upgrade Aquatic](https://github.com/team-abnormals/upgrade-aquatic) ([PR](https://github.com/team-abnormals/upgrade-aquatic/pull/361) opened)
