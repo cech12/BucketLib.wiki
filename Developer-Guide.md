@@ -20,6 +20,19 @@ dependencies {
 
 Replace `${project.bucketlib_version}` with the version of BucketLib that you want to use. The actual versions can be found on the [Github release page](https://github.com/cech12/BucketLib/releases).
 
+### Since BucketLib 1.19.3-1.2.0.0
+
+BucketLib 1.19.3-1.2.0.0 added mixins and developers will need to make sure to tweak their run configurations in order to launch the game in their development environment if using this version or newer as a dependency.
+
+Add both of these lines to both the `client {}` and `server {}` run configuration blocks in the `build.gradle`. These can be placed anywhere within each run configuration, the order does not matter.
+
+```
+property 'mixin.env.remapRefMap', 'true'
+property 'mixin.env.refMapRemappingFile', "${buildDir}/createSrgToMcp/output.srg"
+```
+
+Don't forget to re-generate your IDE runs. (`genIntellijRuns`, `genEclipseRuns`, or `genVSCodeRuns`)
+
 ## Create your bucket
 
 To create a bucket, you only need to register a new item of the class `UniversalBucketItem` and register it via an IMC message at the BucketLib mod by using the `BucketLibApi::registerBucket` method.
