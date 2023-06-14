@@ -26,7 +26,7 @@ BucketLib 1.19.3-1.2.0.0 added mixins and developers will need to make sure to t
 
 Add both of these lines to both the `client {}` and `server {}` run configuration blocks in the `build.gradle`. These can be placed anywhere within each run configuration, the order does not matter.
 
-```
+```groovy
 property 'mixin.env.remapRefMap', 'true'
 property 'mixin.env.refMapRemappingFile', "${buildDir}/createSrgToMcp/output.srg"
 ```
