@@ -124,7 +124,7 @@ Here is an example of the [Ceramic Bucket](https://github.com/cech12/CeramicBuck
 
 ## Example Mods
 * [Ceramic Bucket](https://github.com/cech12/CeramicBucket)
-* [SimpleOres](https://github.com/Sinhika/SimpleOres2)
+* [SimpleOres](https://github.com/Sinhika/SimpleOres2) (Copper Bucket)
 * [Wooden Bucket](https://github.com/cech12/WoodenBucket)
 
 # Make your mod compatible
