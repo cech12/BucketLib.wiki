@@ -44,8 +44,8 @@ repositories {
 }
 
 dependencies {
-    compileOnly fg.deobf("com.github.cech12:BucketLib:${project.bucketlib_version}:api")
-    runtimeOnly fg.deobf("com.github.cech12:BucketLib:${project.bucketlib_version}")
+    compileOnly fg.deobf("com.github.cech12:BucketLib:${bucketlib_version}:api")
+    runtimeOnly fg.deobf("com.github.cech12:BucketLib:${bucketlib_version}")
 }
 ```
 
