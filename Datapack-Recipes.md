@@ -76,4 +76,4 @@ It is importent that the `type` is `bucketlib:milk`.
 
 Here you can find some example recipes, which are already included in this library mod:
 
-https://github.com/cech12/BucketLib/tree/1.19/src/main/resources/data/bucketlib/recipes
+https://github.com/cech12/BucketLib/tree/1.20/common/src/main/resources/data/bucketlib/recipes
