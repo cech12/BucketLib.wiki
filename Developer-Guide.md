@@ -55,12 +55,12 @@ All other adjustments are the same. (see above)
 
 To create a bucket, you only need to register a new item of the class `UniversalBucketItem` and register it via an IMC message at the BucketLib mod by using the `BucketLibApi::registerBucket` method.
 
-Here is an example:
+Here is an example of a Forge mod:
 
 ```java
 //...
-import cech12.bucketlib.api.BucketLibApi;
-import cech12.bucketlib.api.item.UniversalBucketItem;
+import de.cech12.bucketlib.api.BucketLibApi;
+import de.cech12.bucketlib.api.item.UniversalBucketItem;
 //...
 
 @Mod(MOD_ID)
@@ -94,7 +94,7 @@ public class YourMod {
 
 Your bucket can be configured by changing the passed `UniversalBucketItem.Properties` object.
 
-Here is an example of the [Ceramic Bucket](https://github.com/cech12/CeramicBucket) mod:
+Here is an example of the [Ceramic Bucket](https://github.com/cech12/CeramicBucket) Forge mod (a NeoForge version can also be found there):
 
 ```java
     public static final RegistryObject<Item> CERAMIC_BUCKET = ITEMS.register("ceramic_bucket", () -> new UniversalBucketItem(
@@ -112,15 +112,15 @@ It adds server config objects to the properties `upperCrackingTemperature`, `ent
 The property `crackingFluids` can be set via a list of fluids or (in this case) with a fluid tag. This enables the possibility to change the fluids with datapacks or mods like CraftTweaker.
 The property `dyeable` contains a hard coded color and enables the possibility to dye the bucket.
 
-A list of all properties can be found in the class [`UniversalBucketItem.Properties`](https://github.com/cech12/BucketLib/blob/1.18/src/main/java/cech12/bucketlib/api/item/UniversalBucketItem.java).
+A list of all properties can be found in the class [`UniversalBucketItem.Properties`](https://github.com/cech12/BucketLib/blob/1.20/common/src/main/java/de/cech12/bucketlib/api/item/UniversalBucketItem.java).
 
 ## Models & Textures
 
-To have a dynamic item model for your new bucket, you should use the given parent model [`bucketlib:item/universal_bucket`](https://github.com/cech12/BucketLib/blob/1.18/src/main/resources/assets/bucketlib/models/item/universal_bucket.json). It automatically adds the content textures (fluids, blocks, entities) and provides standard textures for the `base`, `lowerBase`, `fluidMask`, `crackedBase`, `crackedLowerBase`, `crackedFluidMask`.
+To have a dynamic item model for your new bucket, you should use the given parent model [`bucketlib:item/universal_bucket`](https://github.com/cech12/BucketLib/blob/1.20/forge/src/main/resources/assets/bucketlib/models/item/universal_bucket.json). It automatically adds the content textures (fluids, blocks, entities) and provides standard textures for the `base`, `lowerBase`, `fluidMask`, `crackedBase`, `crackedLowerBase`, `crackedFluidMask`.
 
 You can overwrite the standard textures to add your own design to your bucket.
 
-The `lower` textures are needed for entity buckets, because the textures of them are placed lower than for fluid or block buckets. Example textures can be found [here](https://github.com/cech12/BucketLib/tree/1.18/src/main/resources/assets/bucketlib/textures/item) and in the [Ceramic Bucket mod](https://github.com/cech12/CeramicBucket/tree/1.18/src/main/resources/assets/ceramicbucket/textures/item).
+The `lower` textures are needed for entity buckets, because the textures of them are placed lower than for fluid or block buckets. Example textures can be found [here](https://github.com/cech12/BucketLib/tree/1.20/common/src/main/resources/assets/bucketlib/textures/item) and in the [Ceramic Bucket mod](https://github.com/cech12/CeramicBucket/tree/1.20/common/src/main/resources/assets/ceramicbucket/textures/item).
 
 The cracked textures only need to be overridden if your bucket uses cracking properties like `upperCrackingTemperature ` or `lowerCrackingTemperature`.
 
