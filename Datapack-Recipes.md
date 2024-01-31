@@ -76,7 +76,7 @@ It is importent that the `type` is `bucketlib:milk`.
 
 ## Empty Bucket Recipes
 
-_since 1.20.1-2.3.1.0_
+_since 1.20.1-2.3.1.0 and 1.20.4-3.1.1.0_
 
 ### All Empty Buckets
 
