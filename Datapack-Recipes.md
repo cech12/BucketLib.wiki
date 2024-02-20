@@ -277,19 +277,19 @@ This mod adds the possibility to add recipes which **fill an empty bucket** from
 
 ```
 {
-"type": "bucketlib:bucket_filling_shapeless",
-"category": "misc",
-"ingredients": [
-{
-"type": "bucketlib:empty"
-},
-{
-"item": "minecraft:salmon"
-}
-],
-"filling_type": "entity",
-"entity": "minecraft:salmon",
-"fluid": "minecraft:water"
+  "type": "bucketlib:bucket_filling_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "type": "bucketlib:empty"
+    },
+    {
+      "item": "minecraft:salmon"
+    }
+  ],
+  "filling_type": "entity",
+  "entity": "minecraft:salmon",
+  "fluid": "minecraft:water"
 }
 ```
 
