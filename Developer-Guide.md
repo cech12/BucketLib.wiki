@@ -147,8 +147,8 @@ A list of all properties can be found in the class [`UniversalBucketItem.Propert
 
 Handling enchantment and dyeable behaviour were moved to item tags in vanilla Minecraft. Therefore it is recommended to add your bucket to the following item tags:
 
-- `minecraft:dyeable` when you configured your custom bucket with the `dyeable` method.
-- `minecraft:enchantable/durability` when you configured your custom bucket with the `durability` method.
+- `minecraft:dyeable` when you configured your custom bucket with the `dyeable` method. (enables the dye recipe)
+- `minecraft:enchantable/durability` when you configured your custom bucket with the `durability` method. (enables the unbreaking enchantment)
 
 ## Models & Textures
 
