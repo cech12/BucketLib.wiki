@@ -143,6 +143,13 @@ The property `dyeable` contains a hard coded color and enables the possibility t
 
 A list of all properties can be found in the class [`UniversalBucketItem.Properties`](https://github.com/cech12/BucketLib/blob/1.20/common/src/main/java/de/cech12/bucketlib/api/item/UniversalBucketItem.java).
 
+### Since 1.20.6
+
+Handling enchantment and dyeable behaviour were moved to item tags in vanilla Minecraft. Therefore it is recommended to add your bucket to the following item tags:
+
+- `minecraft:dyeable` when you configured your custom bucket with the `dyeable` method.
+- `minecraft:enchantable/durability` when you configured your custom bucket with the `durability` method.
+
 ## Models & Textures
 
 To have a dynamic item model for your new bucket, you should use the given parent model [`bucketlib:item/universal_bucket`](https://github.com/cech12/BucketLib/blob/1.20/forge/src/main/resources/assets/bucketlib/models/item/universal_bucket.json). It automatically adds the content textures (fluids, blocks, entities) and provides standard textures for the `base`, `lowerBase`, `fluidMask`, `crackedBase`, `crackedLowerBase`, `crackedFluidMask`.
