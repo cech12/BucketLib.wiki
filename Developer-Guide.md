@@ -26,7 +26,7 @@ dependencies {
 Forge:
 ```groovy
 dependencies {
-    implementation fg.deobf("com.github.cech12.BucketLib:forge:${bucketlib_version}")
+    implementation "com.github.cech12.BucketLib:forge:${bucketlib_version}"
 }
 ```
 
@@ -52,6 +52,16 @@ property 'mixin.env.refMapRemappingFile', "${buildDir}/createSrgToMcp/output.srg
 ```
 
 Don't forget to re-generate your IDE runs. (`genIntellijRuns`, `genEclipseRuns`, or `genVSCodeRuns`)
+
+### Before BucketLib 1.20.6-3.3.0.0 (Forge)
+
+In 1.20.6 Forge removed the obfuscation. So, before that version, the `build.gradle` adjustments were differently:
+
+```groovy
+dependencies {
+    implementation fg.deobf("com.github.cech12.BucketLib:forge:${bucketlib_version}")
+}
+```
 
 ### Before BucketLib 1.20.2-3.0.0.0
 
