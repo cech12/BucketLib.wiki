@@ -180,6 +180,7 @@ Here is an example of the [Ceramic Bucket](https://github.com/cech12/CeramicBuck
 * Ceramic Bucket ([Github](https://github.com/cech12/CeramicBucket), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/ceramic-bucket), [Modrinth](https://modrinth.com/mod/ceramic-bucket))
 * More Buckets ([Github](https://github.com/R4mBLeR/MoreBuckets), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/morebuckets), [Modrinth](https://modrinth.com/mod/morebuckets))
 * SimpleOres (Copper Bucket) ([Github](https://github.com/Sinhika/SimpleOres2), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/simpleores), [Modrinth](https://modrinth.com/mod/simpleores))
+* SimpleOres Fabric (Copper Bucket) ([Github](https://github.com/Paulem79/SimpleOres-fabric), [Curseforge](https://legacy.curseforge.com/minecraft/mc-mods/simpleores-fabric), [Modrinth](https://modrinth.com/mod/simpleores-fabric))
 * Wooden Bucket ([Github](https://github.com/cech12/WoodenBucket), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/wooden-bucket), [Modrinth](https://modrinth.com/mod/wooden-bucket))
 
 # Make your mod compatible
