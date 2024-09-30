@@ -23,7 +23,7 @@ BucketLib is a **Minecraft Forge** library mod for developers. The purpose is to
 
 ## Tags
 
-### "milkable" (Entity)
+### "bucketlib:milkable" (Entity)
 
 All listed entities can be milked by all buckets that using this library mod.
 
