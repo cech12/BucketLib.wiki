@@ -41,4 +41,4 @@ _since 1.20.1-2.3.5.0, 1.20.4-3.2.2.0, 1.20.6-3.3.1.0, 1.21-4.1.1.0_
 
 This tag lists all fluids that should be displayed in a normal bucket instead of a 180° flipped bucket.
 
-Default: <emtpy>
+Default: emtpy
