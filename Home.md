@@ -20,3 +20,25 @@ BucketLib is a **Minecraft Forge** library mod for developers. The purpose is to
 
 * [Datapack Recipes](Datapack-Recipes)
 * [Developer Guide](Developer-Guide)
+
+## Tags
+
+### "milkable" (Entity)
+
+All listed entities can be milked by all buckets that using this library mod.
+
+Default: "minecraft:cow", "minecraft:goat", "minecraft:mooshroom"
+
+### "bucketlib:infinity_enchantable" (Fluid)
+
+This tag lists fluids that enable modded buckets to be enchantable with Infinity. It has only an effect if infinityEnchantmentEnabled config is enabled.
+
+Default: "minecraft:water"
+
+### "bucketlib:no_flipping" (Fluid)
+
+_since 1.20.1-2.3.5.0, 1.20.4-3.2.2.0, 1.20.6-3.3.1.0, 1.21-4.1.1.0_
+
+This tag lists all fluids that should be displayed in a normal bucket instead of a 180° flipped bucket.
+
+Default: <emtpy>
