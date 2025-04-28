@@ -210,6 +210,10 @@ The textures of your bucket contents (blocks & entities) must be placed in the f
 
 **Example:** Your mod with the mod id `epicmod` adds a new block with the id `epicmod:quicksand`. Your texture should be placed here: ``assets/epicmod/textures/item/bucket_content/quicksand.png``
 
+Since 1.20.1-2.3.6.0, 1.20.4-3.2.3.0, 1.20.6-3.3.2.0, 1.21-4.1.3.0 and 1.21.3-4.2.1.0 you can also oversteer the fluid textures in the same way like for entities and blocks.
+
+**Example:** You don't want to use the animated texture of your "bestmod:special_lava" fluid, then place an overlay texture to that place in your resource pack: ``assets/bestmod/textures/item/bucket_content/special_lava.png``
+
 ## Example Mods
 * [Alex's Mobs](https://github.com/Alex-the-666/AlexsMobs) ([PR](https://github.com/Alex-the-666/AlexsMobs/pull/955)) supported since [alexsmobs-1.18.1](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs/files/3782294)
 * [Aquaculture 2](https://github.com/TeamMetallurgy/Aquaculture) ([PR](https://github.com/TeamMetallurgy/Aquaculture/pull/336)) supported since [Aquaculture-1.18.2-2.3.7](https://www.curseforge.com/minecraft/mc-mods/aquaculture/files/3844973)
