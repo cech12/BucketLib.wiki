@@ -41,7 +41,7 @@ dependencies {
 }
 ```
 
-Replace `${bucketlib_version}` with the version of BucketLib that you want to use. The actual versions can be found [here](https://jitpack.io/api/builds/com.github.cech12/BucketLib) or on the Github Releases page.
+Replace `${bucketlib_version}` with the version of BucketLib that you want to use. The actual versions can be found [here](https://jitpack.io/api/builds/com.github.cech12/BucketLib) or on the Github Releases page. If you are planning to support a version range, please consider my [versioning description](https://gist.github.com/cech12/69319028e88c50349a6b044000a6607b) to choose the right range.
 
 Forge specific: BucketLib adds mixins and developers need to make sure to tweak their run configurations in order to launch the game in their development environment.
 Add both of these lines to the `configureEach {}` run configuration block in the `build.gradle` (or to both the `client {}` and `server {}`). These can be placed anywhere within the run configuration, the order does not matter. (**not required for versions before BucketLib 1.19.3-1.2.0.0**)
