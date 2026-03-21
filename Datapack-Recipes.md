@@ -4,7 +4,9 @@ All buckets, that are generated with this mod, can be used as ingredient in data
 
 ### Fluid bucket
 
-If you need to add a recipe with fluid buckets, you should use the ingredient `type` (for Fabric `fabric:type`) `bucketlib:fluid`. You can define a fluid directly by using the `fluid` field or you can define it with a fluid tag by using the `tag` field.
+If you need to add a recipe with fluid buckets, you should use the ingredient `type` (for Fabric `fabric:type`) `bucketlib:fluid`. You can define a fluid directly by using the `fluid` field or you can define it with a fluid tag by using the `tag` field. 
+
+Hint: Do not use this for milk. (see the next chapter)
 
 ```
 {
