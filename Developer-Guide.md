@@ -132,7 +132,7 @@ Here is an example of the [Ceramic Bucket](https://github.com/cech12/CeramicBuck
                     .crackingFluids(ModTags.Fluids.CERAMIC_CRACKING)
                     .milking(ServerConfig.MILKING_ENABLED)
                     .entityObtaining(ServerConfig.FISH_OBTAINING_ENABLED)
-                    .dyeable(14975336)
+                    .dyeable(14975336) //dyeable was removed in 1.21.4-4.3.0.0 in favor of defining tints in the model files
                     .durability(ServerConfig.CERAMIC_BUCKET_DURABILITY)
     ));
 ```
@@ -152,7 +152,43 @@ Handling enchantment and dyeable behaviour were moved to item tags in vanilla Mi
 
 ## Models & Textures
 
-To have a dynamic item model for your new bucket, you should use the given parent model [`bucketlib:item/universal_bucket`](https://github.com/cech12/BucketLib/blob/1.20/forge/src/main/resources/assets/bucketlib/models/item/universal_bucket.json). It automatically adds the content textures (fluids, blocks, entities) and provides standard textures for the `base`, `lowerBase`, `fluidMask`, `crackedBase`, `crackedLowerBase`, `crackedFluidMask`.
+### since 1.21.4-4.3.0.0
+
+To have a dynamic item model for your new bucket, you should use the given model type `bucketlib:universal_bucket` wihtin your item model (assets/YOURMOD/items/your_bucket.json). It automatically adds the content textures (fluids, blocks, entities) and provides standard textures for the `base`, `lowerBase`, `fluidMask`, `crackedBase`, `crackedLowerBase`, `crackedFluidMask`.
+
+The `lower` textures are needed for entity buckets, because the textures of them are placed lower than for fluid or block buckets. Example textures can be found [here](https://github.com/cech12/BucketLib/tree/1.20/common/src/main/resources/assets/bucketlib/textures/item) and in the [Ceramic Bucket mod](https://github.com/cech12/CeramicBucket/tree/1.20/common/src/main/resources/assets/ceramicbucket/textures/item).
+
+The cracked textures only need to be overridden if your bucket uses cracking properties like `upperCrackingTemperature ` or `lowerCrackingTemperature`.
+
+You can add a tint color, if your bucket is dyeable. Don't forget to add your bucket to the "minecraft:dyeable" item tag, if you want it to be dyeable using dye at the crafting table.
+
+It is recommended to not overwrite the fluid masks and to have a similar position for the bucket contents to support the textures of other mods entities & blocks, that can be picked up by a bucket.
+
+Here is an example of the [Ceramic Bucket](https://github.com/cech12/CeramicBucket) mod:
+
+```json
+{
+  "model": {
+    "type": "bucketlib:universal_bucket",
+    "textures": {
+      "base": "ceramicbucket:item/ceramic_bucket",
+      "lowerBase": "ceramicbucket:item/ceramic_bucket_lower",
+      "crackedBase": "ceramicbucket:item/ceramic_bucket_cracked",
+      "crackedLowerBase": "ceramicbucket:item/ceramic_bucket_cracked_lower"
+    },
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1801880
+      }
+    ]
+  }
+}
+```
+
+### before 1.21.4-4.3.0.0
+
+To have a dynamic item model for your new bucket, you should use the given parent model [`bucketlib:item/universal_bucket`](https://github.com/cech12/BucketLib/blob/1.20/forge/src/main/resources/assets/bucketlib/models/item/universal_bucket.json) wihtin your item model (assets/YOURMOD/models/item/your_bucket.json). It automatically adds the content textures (fluids, blocks, entities) and provides standard textures for the `base`, `lowerBase`, `fluidMask`, `crackedBase`, `crackedLowerBase`, `crackedFluidMask`.
 
 You can overwrite the standard textures to add your own design to your bucket.
 
