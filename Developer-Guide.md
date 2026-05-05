@@ -143,6 +143,27 @@ The property `dyeable` contains a hard coded color and enables the possibility t
 
 A list of all properties can be found in the class [`UniversalBucketItem.Properties`](https://github.com/cech12/BucketLib/blob/1.20/common/src/main/java/de/cech12/bucketlib/api/item/UniversalBucketItem.java).
 
+### Since 26.1
+
+The vanilla dye recipe changed and you need to add your own recipe to enable dyeing at the crafting table:
+
+Example:
+```
+{
+  "type": "minecraft:crafting_dye",
+  "category": "misc",
+  "dye": "#minecraft:dyes",
+  "result": {
+    "id": "ceramicbucket:ceramic_bucket"
+  },
+  "target": "ceramicbucket:ceramic_bucket"
+}
+```
+
+### Since 1.21.4
+
+The `dyeable` method was removed in favor of defining tints in the model files, to not hardcode the colors any longer.
+
 ### Since 1.20.6
 
 Handling enchantment and dyeable behaviour were moved to item tags in vanilla Minecraft. Therefore it is recommended to add your bucket to the following item tags:
